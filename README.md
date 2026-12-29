@@ -4,7 +4,7 @@
 
 # Seneschal for Home Assistant
 
-**Your Home Assistant voice assistant, built into macOS.**
+**Your smart home, one shortcut away.**
 
 Seneschal is the bridge between your Mac and the assistant that lives in your Home Assistant.<br>
 Speak or type on the Mac, and a steward with a moustache carries your words home and brings back the answer.
@@ -83,7 +83,8 @@ Seneschal signs in with a **long-lived access token**, a key that you create in 
 1. **Open your profile.** Use the button above, or in Home Assistant click your name at the bottom of the sidebar and choose the **Security** tab. In Seneschal, the link **Create a token in your Home Assistant profile** opens the same page.
 2. **Create the token.** Scroll down to **Long-lived access tokens**, click **Create token** and name it, for example, `Seneschal`.
 3. **Copy it right away.** Home Assistant shows the token only once. If you lose it, delete it and create a new one.
-4. **Paste it into Seneschal.** In the settings, enter the address you use to open Home Assistant, such as `http://homeassistant.local:8123`, paste the token and click **Save and connect**. A green **Connected** means that everything works.
+4. **Paste it into Seneschal.** In the settings, enter the address you use to open Home Assistant, such as `https://home.example.com` or, at home, `http://homeassistant.local:8123`, paste the token and click **Save and connect**. A green **Connected** means that everything works.
+   The token works only with the address you saved it for. If the address changes, Seneschal asks for a token again.
 5. **Choose the assistant** in the section below, or leave **Preferred in Home Assistant**.
 
 > [!WARNING]
@@ -134,6 +135,22 @@ The whole app is translated, down to the remarks the faces make while thinking:
 - **App language:** follows macOS. To change it only for Seneschal, use System Settings → General → Language & Region → Applications.
 - **Spoken language:** set by your Assist pipeline, so you can speak any language your pipeline supports, even one missing from this table.
 - **Something sounds off?** Corrections from native speakers are welcome: [open an issue](https://github.com/seneschal-app/seneschal/issues).
+
+## 🔒 Privacy and security
+
+Seneschal connects directly to your Home Assistant.
+
+- No Seneschal account and no servers in between.
+- No analytics, tracking or advertising.
+- The access token is kept in the macOS Keychain and is sent only to the address you saved it for.
+- The app runs inside the macOS App Sandbox. It listens only when you start it, or when the assistant asks you something back.
+
+Your voice and commands are processed by your Assist pipeline. Depending on how you set it up, that may include cloud services. To keep everything at home, use a [fully local assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/).
+
+> [!WARNING]
+> Plain `http` does not encrypt your token, voice or commands. Use it only on a home network you trust or over a VPN, and `https` everywhere else. Seneschal asks before it sends a token over `http` outside the home network.
+
+Every release lists the SHA-256 checksum of its `.dmg`. To check your download, run `shasum -a 256 ~/Downloads/Seneschal-*.dmg`.
 
 ## 🐞 Problems and ideas
 
