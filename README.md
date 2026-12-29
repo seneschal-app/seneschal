@@ -162,7 +162,9 @@ Please do not open a public issue. Write to [seneschal.ha@gmail.com](mailto:sene
 
 ## 🐞 Problems and ideas
 
-[Open an issue](https://github.com/seneschal-app/seneschal/issues) and add your macOS and Home Assistant versions. Never paste your access token there. This repository holds the downloads and the documentation; the source code is not public.
+Questions, ideas or just want to say hello? Join the [thread on the Home Assistant forum](https://community.home-assistant.io/t/meet-seneschal-a-native-macos-app-for-your-home-assistant-voice-assistant-with-a-moustache/1041616).
+
+Found a bug? [Open an issue](https://github.com/seneschal-app/seneschal/issues) and add your macOS and Home Assistant versions. Never paste your access token there. This repository holds the downloads and the documentation; the source code is not public.
 
 ## ☕ Support
 
