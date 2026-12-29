@@ -14,6 +14,7 @@ Speak or type on the Mac, and a steward with a moustache carries your words home
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-0B2F6E?logo=apple&logoColor=white)
 ![Home Assistant Assist](https://img.shields.io/badge/Home%20Assistant-Assist-18BCF2?logo=homeassistant&logoColor=white)
 ![12 languages](https://img.shields.io/badge/languages-12-5CCBF9)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/seneschal.ha)
 
 https://github.com/user-attachments/assets/e70c50af-6f33-4092-82e9-0a92b4544425
 
@@ -155,6 +156,14 @@ Every release lists the SHA-256 checksum of its `.dmg`. To check your download, 
 ## 🐞 Problems and ideas
 
 [Open an issue](https://github.com/seneschal-app/seneschal/issues) and add your macOS and Home Assistant versions. Never paste your access token there. This repository holds the downloads and the documentation; the source code is not public.
+
+## ☕ Support
+
+Seneschal is free. If it makes your home a little nicer to talk to, you can buy its steward a coffee. He takes it with a splash of milk and tries to keep his moustache out of it.
+
+<a href="https://buymeacoffee.com/seneschal.ha"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="48" alt="Buy me a coffee"></a>
+
+No money to spare? A star, a bug report or a better translation helps just as much.
 
 ## 🙏 Credits
 
