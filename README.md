@@ -153,6 +153,10 @@ Your voice and commands are processed by your Assist pipeline. Depending on how 
 
 Every release lists the SHA-256 checksum of its `.dmg`. To check your download, run `shasum -a 256 ~/Downloads/Seneschal-*.dmg`.
 
+### Reporting a security problem
+
+Please do not open a public issue. Write to [seneschal.ha@gmail.com](mailto:seneschal.ha@gmail.com) and describe how to repeat the problem. Never send your access token.
+
 ## 🐞 Problems and ideas
 
 [Open an issue](https://github.com/seneschal-app/seneschal/issues) and add your macOS and Home Assistant versions. Never paste your access token there. This repository holds the downloads and the documentation; the source code is not public.
