@@ -72,6 +72,8 @@ You need macOS 26 or newer, on Apple silicon or Intel, and Home Assistant with [
 3. Go to System Settings → Privacy & Security, scroll down and click **Open Anyway**.
 4. [Connect it to Home Assistant](#-connect-to-home-assistant) with an access token.
 
+**After an update**, macOS may ask whether Seneschal can use the token saved in your keychain. Enter your Mac login password and click **Always Allow**. This happens because macOS treats each build without an Apple developer signature as a new app. The password goes to macOS, not to Seneschal.
+
 > [!NOTE]
 > This is an early version. Spotlight, Siri and Shortcuts are built in, but macOS allows them only in apps signed by an Apple developer team, so they do not work in this build yet.
 
