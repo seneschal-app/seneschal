@@ -71,6 +71,7 @@ You need macOS 26 or newer, on Apple silicon or Intel, and Home Assistant with [
 2. Open it. macOS blocks the first launch, because this build is not notarized by Apple.
 3. Go to System Settings → Privacy & Security, scroll down and click **Open Anyway**.
 4. [Connect it to Home Assistant](#-connect-to-home-assistant) with an access token.
+5. Press <kbd>⌃</kbd><kbd>⌥</kbd><kbd>V</kbd> and speak. The first time, macOS asks for access to the microphone; click **Allow**.
 
 **After an update**, macOS may ask whether Seneschal can use the token saved in your keychain. Enter your Mac login password and click **Always Allow**. This happens because macOS treats each build without an Apple developer signature as a new app. The password goes to macOS, not to Seneschal.
 
